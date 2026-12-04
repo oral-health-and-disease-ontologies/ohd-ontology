@@ -705,6 +705,22 @@ Declaration(Class(obo:OHD_0008082))
 Declaration(Class(obo:OHD_0008083))
 Declaration(Class(obo:OHD_0008084))
 Declaration(Class(obo:OHD_0008085))
+Declaration(Class(obo:OHD_0008086))
+Declaration(Class(obo:OHD_0008087))
+Declaration(Class(obo:OHD_0008088))
+Declaration(Class(obo:OHD_0008089))
+Declaration(Class(obo:OHD_0008090))
+Declaration(Class(obo:OHD_0008091))
+Declaration(Class(obo:OHD_0008092))
+Declaration(Class(obo:OHD_0008093))
+Declaration(Class(obo:OHD_0008094))
+Declaration(Class(obo:OHD_0008095))
+Declaration(Class(obo:OHD_0008096))
+Declaration(Class(obo:OHD_0008097))
+Declaration(Class(obo:OHD_0008098))
+Declaration(Class(obo:OHD_0008099))
+Declaration(Class(obo:OHD_0008100))
+Declaration(Class(obo:OHD_0008101))
 Declaration(Class(obo:OHD_0010000))
 Declaration(Class(obo:OHD_0010001))
 Declaration(Class(obo:OHD_0010002))
@@ -1341,11 +1357,11 @@ AnnotationAssertion(rdfs:label <http://www.geneontology.org/formats/oboInOwl#Sub
 
 SubAnnotationPropertyOf(<http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym> obo:IAO_0000118)
 
-# Annotation Property: <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> (has_exact_synonym)
+# Annotation Property: <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> (has exact synonym)
 
 SubAnnotationPropertyOf(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> obo:IAO_0000118)
 
-# Annotation Property: <http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> (has_narrow_synonym)
+# Annotation Property: <http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> (has narrow synonym)
 
 SubAnnotationPropertyOf(<http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> obo:IAO_0000118)
 
@@ -6349,16 +6365,17 @@ AnnotationAssertion(rdfs:label obo:OHD_0008006 "obsolete experienced in"@en)
 AnnotationAssertion(owl:deprecated obo:OHD_0008006 "true"^^xsd:boolean)
 SubClassOf(obo:OHD_0008006 <http://www.geneontology.org/formats/oboInOwl#ObsoleteClass>)
 
-# Class: obo:OHD_0008007 (avoidance or anticipatory fear question)
+# Class: obo:OHD_0008007 (obsolete avoidance or anticipatory fear question)
 
-AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008007 "A question that is about either avoidance behavior or fear in anticipation of some event."@en)
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008007 "OBSOLETE. A question that is about either avoidance behavior or fear in anticipation of some event."@en)
+AnnotationAssertion(obo:IAO_0000231 obo:OHD_0008007 "'failed exploratory term'")
 AnnotationAssertion(dcterms:contributor obo:OHD_0008007 <https://orcid.org/0009-0002-7282-0836>)
 AnnotationAssertion(dcterms:created obo:OHD_0008007 "2025-10-14T18:14:24Z"^^xsd:dateTime)
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> obo:OHD_0008007 obo:OHD_0005009)
 AnnotationAssertion(rdfs:comment obo:OHD_0008007 "Class based on the COHRA 'AvoidanceAnticipatoryFear' score sum slot."@en)
-AnnotationAssertion(rdfs:label obo:OHD_0008007 "avoidance or anticipatory fear question"@en)
-EquivalentClasses(obo:OHD_0008007 ObjectUnionOf(obo:OHD_0000421 obo:OHD_0000422 obo:OHD_0000429 obo:OHD_0000430 obo:OHD_0000431 obo:OHD_0000432 obo:OHD_0000433 obo:OHD_0000434))
-SubClassOf(obo:OHD_0008007 obo:OHD_0008011)
+AnnotationAssertion(rdfs:label obo:OHD_0008007 "obsolete avoidance or anticipatory fear question"@en)
+AnnotationAssertion(owl:deprecated obo:OHD_0008007 "true"^^xsd:boolean)
+SubClassOf(obo:OHD_0008007 <http://www.geneontology.org/formats/oboInOwl#ObsoleteClass>)
 
 # Class: obo:OHD_0008008 (dental fear and anxiety assessment instrument)
 
@@ -6476,7 +6493,7 @@ AnnotationAssertion(dcterms:created obo:OHD_0008020 "2025-03-15T16:22:39Z"^^xsd:
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> obo:OHD_0008020 obo:OHD_0005009)
 AnnotationAssertion(rdfs:label obo:OHD_0008020 "avoidance behavior question"@en)
 EquivalentClasses(obo:OHD_0008020 ObjectIntersectionOf(obo:OHD_0008011 ObjectSomeValuesFrom(obo:IAO_0000136 obo:EMRO_0003000)))
-SubClassOf(obo:OHD_0008020 obo:OHD_0008007)
+SubClassOf(obo:OHD_0008020 obo:OHD_0008011)
 
 # Class: obo:OHD_0008021 (health encounter avoidance question)
 
@@ -6722,7 +6739,7 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> obo:
 AnnotationAssertion(rdfs:comment obo:OHD_0008046 "Class based on the COHRA 'FearOfSpecificDentalStimuli' score sum slot."@en)
 AnnotationAssertion(rdfs:label obo:OHD_0008046 "fear of specific dental stimuli question"@en)
 EquivalentClasses(obo:OHD_0008046 ObjectUnionOf(obo:OHD_0000435 obo:OHD_0000436 obo:OHD_0000437 obo:OHD_0000438 obo:OHD_0000439 obo:OHD_0000440))
-SubClassOf(obo:OHD_0008046 obo:OHD_0008007)
+SubClassOf(obo:OHD_0008046 obo:OHD_0008011)
 
 # Class: obo:OHD_0008047 (question about physiological arousal)
 
@@ -6742,7 +6759,7 @@ AnnotationAssertion(dcterms:created obo:OHD_0008048 "2025-10-14T18:47:04Z"^^xsd:
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> obo:OHD_0008048 obo:OHD_0005009)
 AnnotationAssertion(rdfs:comment obo:OHD_0008048 "Class based on the COHRA1 'FearOfPainScore' sum slot."@en)
 AnnotationAssertion(rdfs:label obo:OHD_0008048 "fear of pain question"@en)
-SubClassOf(obo:OHD_0008048 obo:OHD_0008007)
+SubClassOf(obo:OHD_0008048 obo:OHD_0008011)
 
 # Class: obo:OHD_0008049 (obsolete increased breathing rate)
 
@@ -6801,7 +6818,7 @@ AnnotationAssertion(dcterms:created obo:OHD_0008054 "2025-10-14T18:51:35Z"^^xsd:
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> obo:OHD_0008054 obo:OHD_0005009)
 AnnotationAssertion(rdfs:comment obo:OHD_0008054 "Class based on the COHRA 'FearOfMedical' score sum slot."@en)
 AnnotationAssertion(rdfs:label obo:OHD_0008054 "fear of medical procedure question"@en)
-SubClassOf(obo:OHD_0008054 obo:OHD_0008007)
+SubClassOf(obo:OHD_0008054 obo:OHD_0008011)
 
 # Class: obo:OHD_0008055 (IDAF-4C+ 1a. I feel anxious shortly before going to the dentist.)
 
@@ -7127,6 +7144,162 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#inSubset> obo:
 AnnotationAssertion(rdfs:label obo:OHD_0008085 "question about embarrassment"@en)
 EquivalentClasses(obo:OHD_0008085 ObjectIntersectionOf(obo:OHD_0008011 ObjectSomeValuesFrom(obo:IAO_0000136 obo:EMRO_0003002)))
 SubClassOf(obo:OHD_0008085 obo:OHD_0008011)
+
+# Class: obo:OHD_0008086 (subscale)
+
+AnnotationAssertion(Annotation(obo:IAO_0000119 "https://dictionary.apa.org/subscale") obo:IAO_0000115 obo:OHD_0008086 "A scale that taps some specific constituent or otherwise differentiated category of information as part of a larger, overall scheme."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008086 "OHD subscale")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008086 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008086 "2026-11-26T15:05:31Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008086 "subscale"@en)
+SubClassOf(obo:OHD_0008086 obo:IAO_0000030)
+
+# Class: obo:OHD_0008087 (dfs subscale)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008087 "Subscale summing scores from questions in the Dental Fear Survey (DFS)."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008087 "OHD dfs subscale")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008087 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008087 "2026-11-26T15:13:53Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008087 "dfs subscale"@en)
+SubClassOf(obo:OHD_0008087 obo:OHD_0008086)
+
+# Class: obo:OHD_0008088 (idaf subscale)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008088 "Subscale summing scores from questions in the Index of Dental Anxiety and Fear (IDAF-4C+)."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008088 "OHD idaf subscale")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008088 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008088 "2026-11-26T15:14:01Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008088 "idaf subscale"@en)
+SubClassOf(obo:OHD_0008088 obo:OHD_0008086)
+
+# Class: obo:OHD_0008089 (mdas subscale)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008089 "Subscale summing scores from questions in the Modified Dental Anxiety Scale (MDAS)."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008089 "OHD mdas subscale")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008089 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008089 "2026-11-26T15:14:08Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008089 "mdas subscale"@en)
+SubClassOf(obo:OHD_0008089 obo:OHD_0008086)
+
+# Class: obo:OHD_0008090 (dfs_total_score)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008090 "DFS subscale aggregating scores from all DFS questions."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008090 "OHD dfs_total_score")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008090 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008090 "2026-11-26T15:31:35Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008090 "Sum of all 20 dfs items.")
+AnnotationAssertion(rdfs:label obo:OHD_0008090 "dfs_total_score"@en)
+SubClassOf(obo:OHD_0008090 obo:OHD_0008087)
+
+# Class: obo:OHD_0008091 (dfs_avoidance_fear)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008091 "DFS subscale aggregating scores from questions about avoidance behaviors and fear."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008091 "OHD dfs_avoidance_fear")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008091 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008091 "2026-11-26T15:32:02Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008091 "Sum of items 1, 2, 8, 9, 10, 11, 12, 13.")
+AnnotationAssertion(rdfs:label obo:OHD_0008091 "dfs_avoidance_fear"@en)
+SubClassOf(obo:OHD_0008091 obo:OHD_0008087)
+
+# Class: obo:OHD_0008092 (dfs_specific_stimuli_fear)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008092 "DFS subscale aggregating scores from questions about specific stimuli which may arouse fear."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008092 "OHD dfs_specific_stimuli_fear")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008092 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008092 "2026-11-26T15:32:17Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008092 "Sum of items 14, 15, 16, 17, 18, 19.")
+AnnotationAssertion(rdfs:label obo:OHD_0008092 "dfs_specific_stimuli_fear"@en)
+SubClassOf(obo:OHD_0008092 obo:OHD_0008087)
+
+# Class: obo:OHD_0008093 (dfs_physiological_arousal)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008093 "DFS subscale aggregating scores from questions about physiological arousal."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008093 "OHD dfs_physiological_arousal")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008093 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008093 "2026-11-26T15:32:35Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008093 "Sum of items 3, 4, 5, 6, 7.")
+AnnotationAssertion(rdfs:label obo:OHD_0008093 "dfs_physiological_arousal"@en)
+SubClassOf(obo:OHD_0008093 obo:OHD_0008087)
+
+# Class: obo:OHD_0008094 (idaf_total_score)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008094 "IDAF subscale aggregating scores from all IDAF questions."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008094 "OHD idaf_total_score")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008094 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008094 "2026-11-26T15:32:47Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008094 "Sum of the following 8 items: 1a through 1h.")
+AnnotationAssertion(rdfs:label obo:OHD_0008094 "idaf_total_score"@en)
+SubClassOf(obo:OHD_0008094 obo:OHD_0008088)
+
+# Class: obo:OHD_0008095 (idaf_cognitive)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008095 "IDAF subscale aggregating scores from questions about patient cognition."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008095 "OHD idaf_cognitive")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008095 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008095 "2026-11-26T15:32:55Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008095 "Sum of 1d and 1h.")
+AnnotationAssertion(rdfs:label obo:OHD_0008095 "idaf_cognitive"@en)
+SubClassOf(obo:OHD_0008095 obo:OHD_0008088)
+
+# Class: obo:OHD_0008096 (idaf_physiological)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008096 "IDAF subscale aggregating scores of questions about patient physiology."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008096 "OHD idaf_physiological")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008096 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008096 "2026-11-26T15:33:07Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008096 "Sum of 1c and 1f.")
+AnnotationAssertion(rdfs:label obo:OHD_0008096 "idaf_physiological"@en)
+SubClassOf(obo:OHD_0008096 obo:OHD_0008088)
+
+# Class: obo:OHD_0008097 (idaf_behavioral)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008097 "IDAF subscale aggregating scores from questions about patient behavior."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008097 "OHD idaf_behavioral")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008097 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008097 "2026-11-26T15:33:16Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008097 "Sum of items 1b and 1g.")
+AnnotationAssertion(rdfs:label obo:OHD_0008097 "idaf_behavioral"@en)
+SubClassOf(obo:OHD_0008097 obo:OHD_0008088)
+
+# Class: obo:OHD_0008098 (idaf_emotional)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008098 "IDAF subscale aggregating scores from questions about patient emotions."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008098 "OHD idaf_emotional")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008098 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008098 "2026-11-26T15:33:24Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008098 "Sum of items 1a and 1e.")
+AnnotationAssertion(rdfs:label obo:OHD_0008098 "idaf_emotional"@en)
+SubClassOf(obo:OHD_0008098 obo:OHD_0008088)
+
+# Class: obo:OHD_0008099 (idaf_phobia)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008099 "IDAF subscale aggregating scores from questions about patient phobias."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008099 "OHD idaf_phobia")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008099 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008099 "2026-11-26T15:33:31Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008099 "Sum of items 2a through 2c; if either or both 2d or 2e are answered “yes,” then the specific phobia diagnosis does not apply.")
+AnnotationAssertion(rdfs:label obo:OHD_0008099 "idaf_phobia"@en)
+SubClassOf(obo:OHD_0008099 obo:OHD_0008088)
+
+# Class: obo:OHD_0008100 (idaf_stimulus)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008100 "IDAF subscale aggregating scores for questions about stimuli."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008100 "OHD idaf_stimulus")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008100 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008100 "2026-11-26T15:33:40Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008100 "Sum of the following 10 items: 3a through 3j.")
+AnnotationAssertion(rdfs:label obo:OHD_0008100 "idaf_stimulus"@en)
+SubClassOf(obo:OHD_0008100 obo:OHD_0008088)
+
+# Class: obo:OHD_0008101 (mdas_total_score)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008101 "MDAS subscale aggregating scores from all MDAS questions."@en)
+AnnotationAssertion(obo:IAO_0000589 obo:OHD_0008101 "OHD mdas_total_score")
+AnnotationAssertion(dcterms:contributor obo:OHD_0008101 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(dcterms:created obo:OHD_0008101 "2026-11-26T15:33:55Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:description obo:OHD_0008101 "Sum of mdas 1-5.")
+AnnotationAssertion(rdfs:label obo:OHD_0008101 "mdas_total_score"@en)
+SubClassOf(obo:OHD_0008101 obo:OHD_0008089)
 
 # Class: obo:OHD_0010000 (obsolete orofacial pain)
 
