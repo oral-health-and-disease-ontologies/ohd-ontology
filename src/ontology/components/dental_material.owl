@@ -91,6 +91,7 @@ Declaration(Class(obo:OHD_0001084))
 Declaration(Class(obo:OHD_0001085))
 Declaration(Class(obo:OHD_0001086))
 Declaration(Class(obo:OHD_0001087))
+Declaration(Class(obo:OHD_0011000))
 Declaration(Class(oboInOwl:ObsoleteClass))
 Declaration(ObjectProperty(obo:BFO_0000051))
 Declaration(ObjectProperty(obo:BFO_0000052))
@@ -169,11 +170,11 @@ AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition")
 
 AnnotationAssertion(rdfs:label obo:IAO_0000116 "editor note")
 
-# Annotation Property: obo:IAO_0000117 (term editor)
+# Annotation Property: obo:IAO_0000117 (definition editor)
 
 AnnotationAssertion(rdfs:label obo:IAO_0000117 "definition editor")
 
-# Annotation Property: obo:IAO_0000118 (alternative label)
+# Annotation Property: obo:IAO_0000118 (alternative term)
 
 AnnotationAssertion(rdfs:label obo:IAO_0000118 "alternative term")
 
@@ -192,7 +193,7 @@ AnnotationAssertion(rdfs:label obo:IAO_0000232 "curator note")
 
 AnnotationAssertion(rdfs:label obo:IAO_0000412 "imported from")
 
-# Annotation Property: obo:IAO_0010000 (has axiom label)
+# Annotation Property: obo:IAO_0010000 (axiom id)
 
 AnnotationAssertion(rdfs:label obo:IAO_0010000 "axiom id")
 
@@ -917,6 +918,17 @@ AnnotationAssertion(terms:contributor obo:OHD_0001087 <https://orcid.org/0000-00
 AnnotationAssertion(terms:created obo:OHD_0001087 "2025-06-20T15:00:37Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label obo:OHD_0001087 "titanium alloy dental restoration material"@en)
 SubClassOf(obo:OHD_0001087 obo:OHD_0000136)
+
+# Class: obo:OHD_0011000 (giomer resin-based composite dental restoration material)
+
+AnnotationAssertion(Annotation(obo:IAO_0000119 "doi:10.1038/s41405-026-00423-2") Annotation(obo:IAO_0000119 "doi:10.1038/s41405-026-00442-z") obo:IAO_0000115 obo:OHD_0011000 "A resin-based composite dental restoration material whose filler includes surface pre-reacted glass ionomer (S-PRG) particles in a resin matrix, which release fluoride and other ions."@en)
+AnnotationAssertion(terms:contributor obo:OHD_0011000 <https://orcid.org/0000-0003-1909-9269>)
+AnnotationAssertion(terms:created obo:OHD_0011000 "2026-12-23T18:38:05Z"^^xsd:dateTime)
+AnnotationAssertion(oboInOwl:hasDbXref obo:OHD_0011000 "dentamech:b7756840-4a55-489c-b676-d159b35d68c1")
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:OHD_0011000 "giomer"@en)
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:OHD_0011000 "giomer resin composite"@en)
+AnnotationAssertion(rdfs:label obo:OHD_0011000 "giomer resin-based composite dental restoration material"@en)
+SubClassOf(obo:OHD_0011000 obo:OHD_0000036)
 
 
 ############################
