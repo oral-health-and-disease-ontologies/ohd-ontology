@@ -115,7 +115,47 @@ all_assets: $(ASSETS)
 
 # in the ohd.owl release we need to delete the language tags to remove duplicate annotations
 # the "rdfs:isDefinedBy" annotation is also removed from the release version of ohd.owl
-# (both of these are done when $(EDIT_PREPROCESSED) is built; see the main Makefile)
+# (both of these are done when $(EDIT_PREPROCESSED) is built, see below)
+$(EDIT_PREPROCESSED): $(SRC) $(SPARQLDIR)/strip-language-tags.ru $(SPARQLDIR)/remove-ohd-defined-by.ru
+	$(ROBOT) \
+		query --input $< --update $(word 2, $^) \
+		query --update $(word 3, $^) \
+		convert --format ofn --output $@
+
+# applied to every release artefact (base, full, non-classified)
+SHARED_ROBOT_COMMANDS = query \
+	--update $(SPARQLDIR)/strip-language-tags.ru \
+	--update $(SPARQLDIR)/remove-ohd-defined-by.ru \
+	--update $(SPARQLDIR)/remove-duplicate-definitions.ru
+
+# base and full are reasoned with HermiT (ELK for reduce), inferred axioms are annotated
+# and duplicate inferred axioms are excluded
+$(ONT)-base.owl: $(EDIT_PREPROCESSED) $(OTHER_SRC) $(IMPORT_FILES)
+	$(ROBOT_RELEASE_IMPORT_MODE) \
+	reason --reasoner HERMIT \
+		--equivalent-classes-allowed asserted-only \
+		--exclude-tautologies structural \
+		--exclude-duplicate-axioms true \
+		--annotate-inferred-axioms True \
+	relax \
+	reduce -r ELK \
+	remove --base-iri $(URIBASE)/OHD --axioms external --preserve-structure false --trim false \
+	$(SHARED_ROBOT_COMMANDS) \
+	annotate --link-annotation http://purl.org/dc/elements/1.1/type http://purl.obolibrary.org/obo/IAO_8000001 \
+		--ontology-iri $(ONTBASE)/$@ $(ANNOTATE_ONTOLOGY_VERSION) \
+		--output $@.tmp.owl && mv $@.tmp.owl $@
+
+$(ONT)-full.owl: $(EDIT_PREPROCESSED) $(OTHER_SRC) $(IMPORT_FILES)
+	$(ROBOT_RELEASE_IMPORT_MODE) \
+		reason --reasoner HERMIT \
+				--annotate-inferred-axioms true \
+				--exclude-duplicate-axioms true \
+				--equivalent-classes-allowed asserted-only \
+				--exclude-tautologies structural \
+		relax \
+		reduce -r ELK \
+		$(SHARED_ROBOT_COMMANDS) annotate --ontology-iri $(ONTBASE)/$@ $(ANNOTATE_ONTOLOGY_VERSION) --output $@.tmp.owl && mv $@.tmp.owl $@
+
 $(ONT).owl: $(ONT)-full.owl
 	@echo "\n** building $@ **"
 	$(ROBOT) \
@@ -514,3 +554,5 @@ define reason-test
 	$(ROBOT) reason --input $(1) --reasoner $(2) --equivalent-classes-allowed asserted-only \
 		--exclude-tautologies structural --output test.owl && rm test.owl
 endef
+
+include ohd-subsets.Makefile

@@ -106,7 +106,7 @@ export ROBOT_JAVA_ARGS=-Xmx16G
 | `prepare_release` | Runs the whole release pipeline (details below). |
 | `prepare_release_fast` | Same as `prepare_release` but does not rebuild imports, components, or patterns, and does not download mirrors. |
 | `all_assets` | Builds every release file but does **not** copy anything to the repository root. Useful for checking a release before running `prepare_release`. |
-| `public_release` | (Optional) Uses the GitHub CLI (`gh`) to create a **draft** GitHub release named `vYYYY-MM-DD` and upload the release files. You can also create the release by hand on GitHub. |
+| `public_release` | (Optional) Uses the GitHub CLI (`gh`) to create a GitHub release (published, not a draft) named `vYYYY-MM-DD` and upload the release files. You can also create the release by hand on GitHub. |
 
 ### What `prepare_release` does, step by step
 

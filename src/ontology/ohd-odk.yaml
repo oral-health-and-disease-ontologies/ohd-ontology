@@ -2,6 +2,11 @@ id: ohd
 title: "Oral Health and Disease Ontology"
 github_org: oral-health-and-disease-ontologies
 repo: ohd-ontology
+workflows:
+  - docs
+manage_import_declarations: false
+public_release: github
+ensure_valid_rdfxml: false
 report_fail_on: ERROR
 export_formats:
   - owl
@@ -23,30 +28,52 @@ import_group:
   products:
     - id: bfo2_classes
       module_type: custom
+      mirror_type: no_mirror
     - id: caro
+      module_type: custom
+      mirror_type: no_mirror
     - id: cdt
+      module_type: custom
+      mirror_type: no_mirror
     - id: ecto
     - id: fma-jaws-teeth
+      module_type: custom
+      mirror_type: no_mirror
     - id: fma-lymph
+      module_type: custom
+      mirror_type: no_mirror
     - id: fma-mouth-mucosa
+      module_type: custom
+      mirror_type: no_mirror
     - id: fma-tmj
+      module_type: custom
+      mirror_type: no_mirror
     - id: fma-tongue
+      module_type: custom
+      mirror_type: no_mirror
     - id: iao
     - id: ncbi
+      module_type: custom
+      mirror_type: no_mirror
     - id: obi
     - id: ogms
     - id: omrse
     - id: ro
     - id: omo
+    - id: go
+    - id: ido
     - id: envo
     - id: chebi
     - id: emro
     - id: pain
       use_gzipped: TRUE
+subset_group:
+  products:
+    - id: odfa
 components:
   products:
     - filename: dental_material.owl
-    - filename: collaborators.owl
+    - filename: ohd_contributors.owl
 robot_java_args: '-Xmx16G'
 custom_makefile_header: |
   ### Workflow
