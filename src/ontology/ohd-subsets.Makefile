@@ -4,23 +4,12 @@
 ## changes here rather than in the main Makefile.
 
 # ----------------------------------------
-# Subset assets
-# ----------------------------------------
-# note: this overrides the (empty) SUBSETS list in the main Makefile
-
-SUBSETS = odfa
-
-SUBSET_ROOTS = $(patsubst %, $(SUBSETDIR)/%, $(SUBSETS))
-SUBSET_FILES = $(foreach n,$(SUBSET_ROOTS), $(foreach f,$(FORMATS_INCL_TSV), $(n).$(f)))
-
-.PHONY: all_subsets
-all_subsets: $(SUBSET_FILES)
-
-# ----------------------------------------
 # Subsets
 # ----------------------------------------
+# SUBSETS, SUBSET_FILES and all_subsets come from the main Makefile, generated
+# from subset_group in ohd-odk.yaml.
 # To add a subset (e.g., xyz):
-#   1. add xyz to SUBSETS above
+#   1. add xyz to subset_group in ohd-odk.yaml and run update_repo
 #   2. create $(SPARQLDIR)/xyz-subset.rq and $(SUBSETDIR)/xyz-annotations.owl
 #   3. add a rule like the odfa rule below
 
@@ -29,6 +18,10 @@ all_subsets: $(SUBSET_FILES)
 $(SUBSETDIR)/odfa.owl: $(ONT).owl $(SPARQLDIR)/odfa-subset.rq $(SUBSETDIR)/odfa-annotations.owl | $(SUBSETDIR)
 	@echo "\n** building $@ **"
 	$(call extract-subset,$@,$<,$(word 2, $^),$(word 3, $^))
+
+# the annotations file is edited by hand; this keeps the generic subset
+# rule in the main Makefile from rebuilding it from $(ONT).owl
+$(SUBSETDIR)/odfa-annotations.owl: ;
 
 # ----------------------------------------
 # Subset formats
