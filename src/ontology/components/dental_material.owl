@@ -91,6 +91,10 @@ Declaration(Class(obo:OHD_0001084))
 Declaration(Class(obo:OHD_0001085))
 Declaration(Class(obo:OHD_0001086))
 Declaration(Class(obo:OHD_0001087))
+Declaration(Class(obo:OHD_0008086))
+Declaration(Class(obo:OHD_0008087))
+Declaration(Class(obo:OHD_0008088))
+Declaration(Class(obo:OHD_0008089))
 Declaration(Class(oboInOwl:ObsoleteClass))
 Declaration(ObjectProperty(obo:BFO_0000051))
 Declaration(ObjectProperty(obo:BFO_0000052))
@@ -169,11 +173,11 @@ AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition")
 
 AnnotationAssertion(rdfs:label obo:IAO_0000116 "editor note")
 
-# Annotation Property: obo:IAO_0000117 (term editor)
+# Annotation Property: obo:IAO_0000117 (definition editor)
 
 AnnotationAssertion(rdfs:label obo:IAO_0000117 "definition editor")
 
-# Annotation Property: obo:IAO_0000118 (alternative label)
+# Annotation Property: obo:IAO_0000118 (alternative term)
 
 AnnotationAssertion(rdfs:label obo:IAO_0000118 "alternative term")
 
@@ -192,7 +196,7 @@ AnnotationAssertion(rdfs:label obo:IAO_0000232 "curator note")
 
 AnnotationAssertion(rdfs:label obo:IAO_0000412 "imported from")
 
-# Annotation Property: obo:IAO_0010000 (has axiom label)
+# Annotation Property: obo:IAO_0010000 (axiom id)
 
 AnnotationAssertion(rdfs:label obo:IAO_0010000 "axiom id")
 
@@ -338,7 +342,7 @@ AnnotationAssertion(obo:IAO_0000115 obo:OHD_0000000 "A processed material that b
 AnnotationAssertion(obo:IAO_0000118 obo:OHD_0000000 "restoration material")
 AnnotationAssertion(terms:contributor obo:OHD_0000000 <https://orcid.org/0000-0001-9625-1899>)
 AnnotationAssertion(rdfs:label obo:OHD_0000000 "dental restoration material"@en)
-EquivalentClasses(obo:OHD_0000000 ObjectIntersectionOf(obo:OBI_0000047 ObjectSomeValuesFrom(obo:RO_0000087 obo:OHD_0000191)))
+EquivalentClasses(obo:OHD_0000000 ObjectIntersectionOf(obo:OHD_0008086 ObjectSomeValuesFrom(obo:RO_0000087 obo:OHD_0000191)))
 SubClassOf(obo:OHD_0000000 ObjectSomeValuesFrom(obo:BFO_0000053 obo:OHD_0000191))
 
 # Class: obo:OHD_0000001 (amalgam dental restoration material)
@@ -441,6 +445,7 @@ AnnotationAssertion(obo:IAO_0000116 obo:OHD_0000191 "Titus Schleyer 1/1/2014: up
 AnnotationAssertion(terms:contributor obo:OHD_0000191 <https://orcid.org/0000-0001-9625-1899>)
 AnnotationAssertion(terms:contributor obo:OHD_0000191 <https://orcid.org/0000-0003-1829-971X>)
 AnnotationAssertion(rdfs:label obo:OHD_0000191 "dental restoration material role"@en)
+SubClassOf(obo:OHD_0000191 obo:OHD_0008087)
 
 # Class: obo:OHD_0001000 (mineral trioxide aggregate cement dental restoration material)
 
@@ -917,6 +922,41 @@ AnnotationAssertion(terms:contributor obo:OHD_0001087 <https://orcid.org/0000-00
 AnnotationAssertion(terms:created obo:OHD_0001087 "2025-06-20T15:00:37Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label obo:OHD_0001087 "titanium alloy dental restoration material"@en)
 SubClassOf(obo:OHD_0001087 obo:OHD_0000136)
+
+# Class: obo:OHD_0008086 (orofacial restoration material)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008086 "A processed material that bears an orofacial restoration material role.")
+AnnotationAssertion(terms:contributor obo:OHD_0008086 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(terms:created obo:OHD_0008086 "2026-12-29T17:45:42Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008086 "orofacial restoration material"@en)
+EquivalentClasses(obo:OHD_0008086 ObjectIntersectionOf(obo:OBI_0000047 ObjectSomeValuesFrom(obo:RO_0000087 obo:OHD_0008087)))
+SubClassOf(obo:OHD_0008086 obo:OBI_0000047)
+SubClassOf(obo:OHD_0008086 ObjectSomeValuesFrom(obo:BFO_0000053 obo:OHD_0008087))
+
+# Class: obo:OHD_0008087 (orofacial restoration material role)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008087 "A material to be added role that is born by a portion of material and is realized during a process in which the material plays a role in restoring some part of the orofacial region. Orofacial restoration material roles are realized in processes that restore some part of the orofacial region.")
+AnnotationAssertion(terms:contributor obo:OHD_0008087 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(terms:created obo:OHD_0008087 "2026-12-29T17:49:42Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008087 "orofacial restoration material role"@en)
+
+# Class: obo:OHD_0008088 (dental bone grafting material)
+
+AnnotationAssertion(Annotation(obo:IAO_0000119 "21 CFR 872.3930") obo:IAO_0000115 obo:OHD_0008088 "A processed material that is intended to fill, augment or reconstruct periodontal or bony defects of the oral and maxillofacial region.")
+AnnotationAssertion(terms:contributor obo:OHD_0008088 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(terms:created obo:OHD_0008088 "2026-12-29T19:14:45Z"^^xsd:dateTime)
+AnnotationAssertion(oboInOwl:hasBroadSynonym obo:OHD_0008088 "bone grafting material")
+AnnotationAssertion(oboInOwl:hasRelatedSynonym obo:OHD_0008088 "bone substitute")
+AnnotationAssertion(rdfs:label obo:OHD_0008088 "dental bone grafting material"@en)
+SubClassOf(obo:OHD_0008088 obo:OHD_0008086)
+
+# Class: obo:OHD_0008089 (tooth-derived bone grafting material)
+
+AnnotationAssertion(Annotation(obo:IAO_0000119 "doi:10.1007/s12663-024-02311-4") obo:IAO_0000115 obo:OHD_0008089 "A dental bone grafting material that is made by grinding extracted human teeth, valued chiefly for their dentin.")
+AnnotationAssertion(terms:contributor obo:OHD_0008089 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(terms:created obo:OHD_0008089 "2026-12-29T19:25:08Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008089 "tooth-derived bone grafting material"@en)
+SubClassOf(obo:OHD_0008089 obo:OHD_0008088)
 
 
 ############################
