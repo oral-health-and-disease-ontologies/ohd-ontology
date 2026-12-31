@@ -39,6 +39,7 @@ Declaration(Class(obo:OHD_0000146))
 Declaration(Class(obo:OHD_0000147))
 Declaration(Class(obo:OHD_0000156))
 Declaration(Class(obo:OHD_0000191))
+Declaration(Class(obo:OHD_0000314))
 Declaration(Class(obo:OHD_0001000))
 Declaration(Class(obo:OHD_0001005))
 Declaration(Class(obo:OHD_0001006))
@@ -91,6 +92,9 @@ Declaration(Class(obo:OHD_0001084))
 Declaration(Class(obo:OHD_0001085))
 Declaration(Class(obo:OHD_0001086))
 Declaration(Class(obo:OHD_0001087))
+Declaration(Class(obo:OHD_0008090))
+Declaration(Class(obo:OHD_0008091))
+Declaration(Class(obo:OHD_0008092))
 Declaration(Class(oboInOwl:ObsoleteClass))
 Declaration(ObjectProperty(obo:BFO_0000051))
 Declaration(ObjectProperty(obo:BFO_0000052))
@@ -169,11 +173,11 @@ AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition")
 
 AnnotationAssertion(rdfs:label obo:IAO_0000116 "editor note")
 
-# Annotation Property: obo:IAO_0000117 (term editor)
+# Annotation Property: obo:IAO_0000117 (definition editor)
 
 AnnotationAssertion(rdfs:label obo:IAO_0000117 "definition editor")
 
-# Annotation Property: obo:IAO_0000118 (alternative label)
+# Annotation Property: obo:IAO_0000118 (alternative term)
 
 AnnotationAssertion(rdfs:label obo:IAO_0000118 "alternative term")
 
@@ -192,7 +196,7 @@ AnnotationAssertion(rdfs:label obo:IAO_0000232 "curator note")
 
 AnnotationAssertion(rdfs:label obo:IAO_0000412 "imported from")
 
-# Annotation Property: obo:IAO_0010000 (has axiom label)
+# Annotation Property: obo:IAO_0010000 (axiom id)
 
 AnnotationAssertion(rdfs:label obo:IAO_0010000 "axiom id")
 
@@ -917,6 +921,35 @@ AnnotationAssertion(terms:contributor obo:OHD_0001087 <https://orcid.org/0000-00
 AnnotationAssertion(terms:created obo:OHD_0001087 "2025-06-20T15:00:37Z"^^xsd:dateTime)
 AnnotationAssertion(rdfs:label obo:OHD_0001087 "titanium alloy dental restoration material"@en)
 SubClassOf(obo:OHD_0001087 obo:OHD_0000136)
+
+# Class: obo:OHD_0008090 (dental prosthetic material)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008090 "A processed material that bears a dental prosthetic material role."@en)
+AnnotationAssertion(terms:contributor obo:OHD_0008090 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(terms:created obo:OHD_0008090 "2026-12-31T18:28:05Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008090 "dental prosthetic material"@en)
+EquivalentClasses(obo:OHD_0008090 ObjectIntersectionOf(obo:OBI_0000047 ObjectSomeValuesFrom(obo:RO_0000087 obo:OHD_0008091)))
+SubClassOf(obo:OHD_0008090 obo:OBI_0000047)
+SubClassOf(obo:OHD_0008090 ObjectSomeValuesFrom(obo:BFO_0000053 obo:OHD_0008091))
+
+# Class: obo:OHD_0008091 (dental prosthetic material role)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OHD_0008091 "A material to be added role that is born by a portion of material and is realized during a process in which the material plays a role in replacing some portion of the tooth. Dental prosthetic material roles are realized in processes that take the place of missing teeth or parts of teeth."@en)
+AnnotationAssertion(terms:contributor obo:OHD_0008091 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(terms:created obo:OHD_0008091 "2026-12-31T18:29:46Z"^^xsd:dateTime)
+AnnotationAssertion(rdfs:label obo:OHD_0008091 "dental prosthetic material role"@en)
+SubClassOf(obo:OHD_0008091 obo:OHD_0000314)
+
+# Class: obo:OHD_0008092 (denture base polymer material)
+
+AnnotationAssertion(Annotation(obo:IAO_0000119 "ISO 20795-1:2013") obo:IAO_0000115 obo:OHD_0008092 "A processed material that is a polymer or copolymer used to form the denture base: the part of a denture that rests on the soft tissues and to which artificial teeth are added."@en)
+AnnotationAssertion(terms:contributor obo:OHD_0008092 <https://orcid.org/0009-0002-7282-0836>)
+AnnotationAssertion(terms:created obo:OHD_0008092 "2026-12-31T18:42:16Z"^^xsd:dateTime)
+AnnotationAssertion(oboInOwl:hasBroadSynonym obo:OHD_0008092 "denture base material")
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:OHD_0008092 "denture base polymer")
+AnnotationAssertion(oboInOwl:hasExactSynonym obo:OHD_0008092 "denture base resin")
+AnnotationAssertion(rdfs:label obo:OHD_0008092 "denture base polymer material"@en)
+SubClassOf(obo:OHD_0008092 obo:OHD_0008090)
 
 
 ############################
